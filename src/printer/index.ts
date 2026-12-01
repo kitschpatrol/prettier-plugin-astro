@@ -195,11 +195,9 @@ export function print(path: AstPath, options: ParserOptions, printChild: printFn
 				indent(
 					group([
 						attributes,
-						hugStart
+						hugStart || isPreTagContent(path) || options.bracketSameLine
 							? ''
-							: !isPreTagContent(path) && !options.bracketSameLine
-								? dedent(softline)
-								: '',
+							: dedent(softline),
 					]),
 				),
 			];

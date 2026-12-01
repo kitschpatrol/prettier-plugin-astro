@@ -54,7 +54,6 @@ export default eslintConfig(
 			'unicorn/no-negated-condition': 'off',
 			'unicorn/no-new-array': 'off',
 			'unicorn/no-null': 'off',
-			'unicorn/no-useless-undefined': 'off',
 			'unicorn/prefer-array-flat-map': 'off',
 			'unicorn/prefer-at': 'off',
 			'unicorn/prefer-export-from': 'off',
